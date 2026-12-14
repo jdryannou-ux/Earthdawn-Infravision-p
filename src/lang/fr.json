@@ -1,0 +1,44 @@
+{
+  "EDINFRA": {
+    "Loaded": "Earthdawn Infravision chargé.",
+    "Version": {
+      "Newer": "Foundry {version} est plus récent que la dernière version testée ({verified}). Le module reste actif, mais sa compatibilité n'est pas vérifiée.",
+      "Older": "Foundry {version} est plus ancien que la génération minimale prise en charge ({minimum}).",
+      "Unknown": "La version de Foundry n'a pas pu être lue. La compatibilité n'est pas vérifiée."
+    },
+    "Diagnostic": {
+      "Title": "Diagnostic Earthdawn Infravision"
+    },
+    "Mode": {
+      "Label": "Infravision"
+    },
+    "ThermalConfig": {
+      "Title": "Configuration thermique",
+      "Emission": "Émission de chaleur",
+      "EmissionHint": "Tous les tokens émettent de la chaleur par défaut. Décochez cette case uniquement pour exclure ce token de la détection thermique.",
+      "Level": "Niveau de chaleur",
+      "Unset": "Non défini",
+      "LevelHint": "Valeur de référence : 3/6, chaleur humaine moyenne. Le niveau détermine la couleur du halo : niveaux 1–2 jaune, 3–4 orange, 5 orange-rouge et 6 rouge."
+    },
+    "ThermalAmbientLightConfig": {
+      "Title": "Configuration thermique de la lumière",
+      "Emission": "Source de chaleur",
+      "EmissionHint": "Une lumière ambiante est froide par défaut. Cochez cette case pour qu'elle émette une source thermique détectable.",
+      "Level": "Niveau de chaleur",
+      "LevelHint": "Valeur de 0 à 6. Le niveau ne suffit pas à activer l'émission. Si une source est activée sans niveau enregistré, le niveau utilisé est 3.",
+      "InvalidLevel": "Niveau enregistré invalide"
+    },
+    "Settings": {
+      "Tokens": {
+        "Name": "Sources thermiques : Tokens",
+        "Hint": "Active la chaleur des Tokens pour l'Infravision. Désactivé, aucun Token n'est détecté ; les réglages individuels sont conservés et s'appliquent de nouveau à la réactivation."
+      },
+      "AmbientLights": {
+        "Name": "Sources thermiques : lumières d'ambiance",
+        "Hint": "Active la chaleur des lumières d'ambiance pour l'Infravision. Désactivé, aucune lumière n'émet ; les réglages individuels sont conservés et s'appliquent de nouveau à la réactivation."
+      },
+      "TokensDisabledNotice": "Les sources thermiques des Tokens sont désactivées globalement dans les paramètres du module. Ce réglage sera appliqué à leur réactivation.",
+      "AmbientLightsDisabledNotice": "Les sources thermiques des lumières sont désactivées globalement dans les paramètres du module. Ce réglage sera appliqué à leur réactivation."
+    }
+  }
+}

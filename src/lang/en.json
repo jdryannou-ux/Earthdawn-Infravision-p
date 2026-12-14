@@ -1,0 +1,44 @@
+{
+  "EDINFRA": {
+    "Loaded": "Earthdawn Infravision loaded.",
+    "Version": {
+      "Newer": "Foundry {version} is newer than the last tested version ({verified}). The module stays active, but its compatibility is not verified.",
+      "Older": "Foundry {version} is older than the minimum supported generation ({minimum}).",
+      "Unknown": "The Foundry version could not be read. Compatibility is not verified."
+    },
+    "Diagnostic": {
+      "Title": "Earthdawn Infravision diagnostic"
+    },
+    "Mode": {
+      "Label": "Infravision"
+    },
+    "ThermalConfig": {
+      "Title": "Thermal configuration",
+      "Emission": "Heat emission",
+      "EmissionHint": "All tokens emit heat by default. Uncheck this box only to exclude this token from thermal detection.",
+      "Level": "Heat level",
+      "Unset": "Not set",
+      "LevelHint": "Reference value: 3/6, average human body heat. The level determines the glow color: levels 1–2 yellow, 3–4 orange, 5 orange-red, and 6 red."
+    },
+    "ThermalAmbientLightConfig": {
+      "Title": "Light thermal configuration",
+      "Emission": "Heat source",
+      "EmissionHint": "An ambient light is cold by default. Check this box to make it emit a detectable thermal source.",
+      "Level": "Heat level",
+      "LevelHint": "Value from 0 to 6. The level alone does not activate emission. If a source is enabled without a stored level, level 3 is used.",
+      "InvalidLevel": "Invalid stored level"
+    },
+    "Settings": {
+      "Tokens": {
+        "Name": "Heat sources: Tokens",
+        "Hint": "Enables Token heat for Infravision. When disabled, no Token is detected; individual settings are kept and apply again once re-enabled."
+      },
+      "AmbientLights": {
+        "Name": "Heat sources: ambient lights",
+        "Hint": "Enables ambient light heat for Infravision. When disabled, no light emits; individual settings are kept and apply again once re-enabled."
+      },
+      "TokensDisabledNotice": "Token heat sources are globally disabled in the module settings. This setting will apply once they are re-enabled.",
+      "AmbientLightsDisabledNotice": "Ambient light heat sources are globally disabled in the module settings. This setting will apply once they are re-enabled."
+    }
+  }
+}

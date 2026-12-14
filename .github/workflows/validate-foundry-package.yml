@@ -1,0 +1,40 @@
+name: Validate Foundry 1.1.0 package
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: foundry-package-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-package:
+    name: Validate whitelist, hashes and Foundry manifest
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate 25 pinned files and public module.json
+        run: python scripts/ci/validate_foundry_package.py
+      - name: Build and verify Foundry ZIP
+        run: python scripts/ci/validate_foundry_package.py --output dist/earthdawn-infravision-1.1.0.zip
+      - name: Upload validation artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: foundry-package-validation-1.1.0
+          path: dist/earthdawn-infravision-1.1.0.zip
+          if-no-files-found: error
+          retention-days: 7

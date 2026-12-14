@@ -1,0 +1,36 @@
+{
+  "id": "earthdawn-infravision",
+  "type": "module",
+  "title": "Earthdawn Infravision",
+  "description": "Module d’infravision thermique pour Earthdawn 4e : affiche aux observateurs disposant de l’infravision les halos des sources de chaleur visibles.",
+  "version": "1.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "authors": [
+    {
+      "name": "jdryannou-ux"
+    }
+  ],
+  "esmodules": [
+    "src/scripts/main.js"
+  ],
+  "languages": [
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "src/lang/fr.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "src/lang/en.json"
+    }
+  ],
+  "license": "LICENSE",
+  "url": "https://github.com/jdryannou-ux/Earthdawn-Infravision-p",
+  "manifest": "https://raw.githubusercontent.com/jdryannou-ux/Earthdawn-Infravision-p/main/module.json",
+  "download": "https://github.com/jdryannou-ux/Earthdawn-Infravision-p/releases/download/v1.1.0/earthdawn-infravision-1.1.0.zip",
+  "media": []
+}
