@@ -1,0 +1,17 @@
+# Local files and operating-system metadata
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.coverage
+
+# Generated package artifacts
+/dist/
+/build/
