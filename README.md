@@ -35,9 +35,15 @@ Les halos sont des marqueurs thermiques ponctuels ; ils ne représentent pas tou
 
 ## Installation
 
-La distribution de la version 1.1.0 sera indiquée avec sa publication. Le manifeste d'installation Foundry et l'archive de version doivent être fournis depuis les ressources officielles du dépôt public ; ils ne sont pas encore publiés.
+### Installation via le manifeste (recommandée)
 
-Pour une installation manuelle après publication, utiliser l'archive ZIP de la version et conserver le dossier `earthdawn-infravision` directement dans `Data/modules/`, avec `module.json` à la racine de ce dossier. Activer ensuite le module dans le monde Foundry.
+Dans Foundry VTT, ouvrir **Add-on Modules → Install Module**, coller l'URL suivante dans le champ du manifeste, puis lancer l'installation :
+
+`https://raw.githubusercontent.com/jdryannou-ux/Earthdawn-Infravision-p/main/module.json`
+
+### Installation manuelle
+
+Télécharger l'archive de la version **[v1.1.0](https://github.com/jdryannou-ux/Earthdawn-Infravision-p/releases/tag/v1.1.0)**, puis conserver le dossier `earthdawn-infravision` directement dans `Data/modules/`, avec `module.json` à la racine de ce dossier. Activer ensuite le module dans le monde Foundry.
 
 ## Documentation
 
