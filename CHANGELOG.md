@@ -1,5 +1,7 @@
 # Journal des modifications
 
+*Version anglaise : [CHANGELOG.en.md](CHANGELOG.en.md)*
+
 Ce journal décrit les versions destinées à la distribution publique. Les prototypes et étapes de validation internes ne sont pas listés ici.
 
 ## 1.1.0 — version initiale
