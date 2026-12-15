@@ -1,5 +1,7 @@
 # Guide du MJ — Earthdawn Infravision 1.1.0
 
+*English version: [GUIDE-MJ.en.md](GUIDE-MJ.en.md)*
+
 ## 1. À quoi sert le module ?
 
 Le module ajoute une détection thermique à l'Infravision d'Earthdawn 4e dans Foundry VTT. Un observateur doit disposer du mode Infravision pour détecter les sources thermiques. La capacité de l'observateur et l'émission de chaleur de la cible sont deux réglages distincts.
