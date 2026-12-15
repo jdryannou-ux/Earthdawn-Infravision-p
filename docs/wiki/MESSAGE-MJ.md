@@ -1,5 +1,7 @@
 # Présentation à destination du MJ — Earthdawn Infravision 1.1.0
 
+*English version: [MESSAGE-MJ.en.md](MESSAGE-MJ.en.md)*
+
 Bonjour,
 
 **Earthdawn Infravision** ajoute au système Earthdawn 4e de Foundry VTT des réglages permettant de distinguer les observateurs dotés de l'Infravision et les sources qui émettent de la chaleur.
