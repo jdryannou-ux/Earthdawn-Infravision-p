@@ -1,5 +1,7 @@
 # Earthdawn Infravision
 
+*English version: [README.en.md](README.en.md)*
+
 Module d'infravision thermique pour **Earthdawn 4e** sur **Foundry Virtual Tabletop V14**.
 
 La version **1.1.0** ajoute la prise en charge des sources thermiques portées par les Tokens et les lumières ambiantes. Elle utilise les mécanismes natifs de vision de Foundry pour déterminer ce qu'un observateur peut détecter.
