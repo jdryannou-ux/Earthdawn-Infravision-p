@@ -1,5 +1,7 @@
 # Documentation — Earthdawn Infravision 1.1.0
 
+*English version: [README.en.md](README.en.md)*
+
 Cette documentation accompagne le module **Earthdawn Infravision** pour Foundry VTT et le système Earthdawn 4e.
 
 ## Guide
