@@ -35,9 +35,15 @@ Halos are point-like heat markers; they do not represent the whole lit area.
 
 ## Installation
 
-The distribution of version 1.1.0 will be announced with its publication. The Foundry installation manifest and the release archive must be provided from the public repository's official resources; they are not published yet.
+### Installation using the manifest (recommended)
 
-For a manual installation after publication, use the release ZIP archive and keep the `earthdawn-infravision` folder directly inside `Data/modules/`, with `module.json` at the root of that folder. Then enable the module in your Foundry world.
+In Foundry VTT, open **Add-on Modules → Install Module**, paste the following URL into the Manifest URL field, and install:
+
+`https://raw.githubusercontent.com/jdryannou-ux/Earthdawn-Infravision-p/main/module.json`
+
+### Manual installation
+
+Download the **[v1.1.0 release archive](https://github.com/jdryannou-ux/Earthdawn-Infravision-p/releases/tag/v1.1.0)**. Keep the `earthdawn-infravision` folder directly inside `Data/modules/`, with `module.json` at the root of that folder. Then enable the module in your Foundry world.
 
 ## Documentation
 
