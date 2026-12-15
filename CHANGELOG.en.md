@@ -2,7 +2,7 @@
 
 *French version: [CHANGELOG.md](CHANGELOG.md)*
 
-This log describes versions intended for public distribution. Internal prototypes and validation steps are not listed here.
+This log describes versions intended for public distribution. Internal prototypes and validation steps are not listed.
 
 ## 1.1.0 — initial version
 
